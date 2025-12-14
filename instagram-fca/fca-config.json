@@ -1,0 +1,40 @@
+{
+  "name": "instagram-fca",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gtajisan",
+    "email": "ffjisan804@gmail.com",
+    "github": "https://github.com/Gtajisan"
+  },
+  "defaultOptions": {
+    "autoReconnect": true,
+    "randomUserAgent": true,
+    "autoMarkRead": false,
+    "selfListen": false,
+    "emitReady": true,
+    "listenTimeout": 60000,
+    "listenInterval": 3000,
+    "updatePresence": false,
+    "forceLogin": false,
+    "logLevel": "info"
+  },
+  "api": {
+    "baseUrl": "https://i.instagram.com/api/v1",
+    "webUrl": "https://www.instagram.com",
+    "appId": "936619743392459"
+  },
+  "limits": {
+    "maxRetries": 3,
+    "requestTimeout": 30000,
+    "pollInterval": 3000,
+    "maxBackoff": 300000
+  },
+  "features": {
+    "messaging": true,
+    "mediaUpload": true,
+    "storyViewing": true,
+    "userSearch": true,
+    "feedBrowsing": true,
+    "groupChats": true
+  }
+}
